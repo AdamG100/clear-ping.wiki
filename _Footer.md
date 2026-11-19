@@ -1,0 +1,1 @@
+These pages are made from [docs/](https://github.com/AdamG100/clear-ping/tree/main/docs) in the repository, and edits made here are replaced the next time they change there. To change a page, change its guide in `docs/`.
